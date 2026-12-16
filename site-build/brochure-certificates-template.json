@@ -1,0 +1,1663 @@
+{
+  "version": "0.4",
+  "title": "Meida brochure certificates",
+  "type": "page",
+  "content": [
+    {
+      "id": "b02eaa9",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "padding": {
+          "unit": "px",
+          "top": "16",
+          "right": "48",
+          "bottom": "16",
+          "left": "48",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 20,
+          "row": "20",
+          "column": "20"
+        },
+        "flex_direction_mobile": "column",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "16",
+          "right": "22",
+          "bottom": "16",
+          "left": "22",
+          "isLinked": false
+        },
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "71da7cd",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "row": "20",
+              "column": "20"
+            },
+            "flex_direction_mobile": "row",
+            "width": {
+              "unit": "%",
+              "size": 30,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_align_items": "center"
+          },
+          "elements": [
+            {
+              "id": "fb0c58f",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "id": 41,
+                  "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brand-logo-1024x1024.jpg"
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "height_mobile": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "object-fit": "contain",
+                "link_to": "custom",
+                "link": {
+                  "url": "https://meida-furniture.com/?page_id=99&preview=true"
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "332677f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "MEIDA GROUP",
+                "header_size": "p",
+                "title_color": "#10243A",
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.13,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "d979f3e",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 8,
+              "row": "8",
+              "column": "8"
+            },
+            "flex_direction_mobile": "row",
+            "width": {
+              "unit": "%",
+              "size": 70,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_justify_content": "flex-end",
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "0cceca0",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Products",
+                "link": {
+                  "url": "https://meida-furniture.com/?page_id=124&preview=true"
+                },
+                "button_text_color": "#FFFFFF",
+                "background_color": "#10243A",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "22",
+                  "bottom": "16",
+                  "left": "22",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "ab0350d",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Factory",
+                "link": {
+                  "url": "https://meida-furniture.com/?page_id=129&preview=true"
+                },
+                "button_text_color": "#FFFFFF",
+                "background_color": "#10243A",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "22",
+                  "bottom": "16",
+                  "left": "22",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "8e67f4d",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Send Inquiry",
+                "link": {
+                  "url": "#inquiry-modal-content"
+                },
+                "button_text_color": "#10243A",
+                "background_color": "#FF6B2C",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "22",
+                  "bottom": "16",
+                  "left": "22",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Arial",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "9a82de3",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "64",
+          "bottom": "76",
+          "left": "64",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 20,
+          "row": "20",
+          "column": "20"
+        },
+        "_element_id": "certificate-gallery",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "42",
+          "right": "22",
+          "bottom": "42",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "c1a254e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "RESEARCH & DEVELOPMENT",
+            "header_size": "p",
+            "title_color": "#FF6B2C",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 11,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 11,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.13,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "56ad6e6",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Patents & Certifications",
+            "header_size": "h1",
+            "title_color": "#10243A",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 52,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.13,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "5bc73c1",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Our company brochure presents 121 invention and utility model patents.</p>",
+            "text_color": "#526477",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "b0fd507",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "id": 114,
+              "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brochure-patents.png"
+            },
+            "image_size": "full",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "height": {
+              "unit": "px",
+              "size": 480,
+              "sizes": []
+            },
+            "height_mobile": {
+              "unit": "px",
+              "size": 280,
+              "sizes": []
+            },
+            "object-fit": "contain"
+          },
+          "elements": []
+        },
+        {
+          "id": "42d9693",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "row": "20",
+              "column": "20"
+            },
+            "flex_direction_mobile": "column"
+          },
+          "elements": [
+            {
+              "id": "41b787f",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "row": "20",
+                  "column": "20"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 33.33,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "10daa87",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": 115,
+                      "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brochure-certificate_1.jpeg"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "height": {
+                      "unit": "px",
+                      "size": 320,
+                      "sizes": []
+                    },
+                    "height_mobile": {
+                      "unit": "px",
+                      "size": 280,
+                      "sizes": []
+                    },
+                    "object-fit": "contain"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "3bcc6cf",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "row": "20",
+                  "column": "20"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 33.33,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "91bd21d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": 116,
+                      "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brochure-certificate_2.jpeg"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "height": {
+                      "unit": "px",
+                      "size": 320,
+                      "sizes": []
+                    },
+                    "height_mobile": {
+                      "unit": "px",
+                      "size": 280,
+                      "sizes": []
+                    },
+                    "object-fit": "contain"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "53a6f1f",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "row": "20",
+                  "column": "20"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 33.33,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "b2292d0",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": 117,
+                      "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brochure-certificate_3.jpeg"
+                    },
+                    "image_size": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 100,
+                      "sizes": []
+                    },
+                    "height": {
+                      "unit": "px",
+                      "size": 320,
+                      "sizes": []
+                    },
+                    "height_mobile": {
+                      "unit": "px",
+                      "size": 280,
+                      "sizes": []
+                    },
+                    "object-fit": "contain"
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "c9b8d8c",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Qualification documents reproduced from the company brochure. Contact us for documents relevant to your procurement requirements.</p>",
+            "text_color": "#526477",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "63d273b",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "64",
+          "bottom": "76",
+          "left": "64",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 20,
+          "row": "20",
+          "column": "20"
+        },
+        "_element_id": "quote",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "42",
+          "right": "22",
+          "bottom": "42",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#10243A",
+        "background_image": {
+          "id": 119,
+          "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brochure-packed_warehouse-scaled.png"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_overlay_background": "classic",
+        "background_overlay_color": "#10243A",
+        "background_overlay_opacity": {
+          "unit": "px",
+          "size": 0.9,
+          "sizes": []
+        }
+      },
+      "elements": [
+        {
+          "id": "4dd21c3",
+          "elType": "container",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "row": "20",
+              "column": "20"
+            },
+            "flex_direction_mobile": "column"
+          },
+          "elements": [
+            {
+              "id": "9a16e49",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "row": "20",
+                  "column": "20"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 46,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "138f15c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "LET’S DISCUSS YOUR PROJECT",
+                    "header_size": "p",
+                    "title_color": "#FF6B2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_weight": "600",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 11,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 11,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.13,
+                      "sizes": []
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "aeee1d2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Get Your School Furniture Project Solution Now",
+                    "header_size": "h2",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_weight": "600",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 44,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 32,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.13,
+                      "sizes": []
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ece7b96",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Share your product requirements, quantities and destination. Our team will help you plan the next step.</p>",
+                    "text_color": "#D8E3EC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65,
+                      "sizes": []
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "344e380",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "WhatsApp",
+                    "link": {
+                      "url": "https://wa.me/8618779980720"
+                    },
+                    "button_text_color": "#10243A",
+                    "background_color": "#FF6B2C",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "22",
+                      "bottom": "16",
+                      "left": "22",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_weight": "600",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "02532f1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p><a style=\"color:#FFFFFF\" href=\"mailto:lily900720@126.com\">lily900720@126.com</a></p>",
+                    "text_color": "#D8E3EC",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65,
+                      "sizes": []
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "76d9497",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>WeChat available for Chinese-speaking buyers.</p>",
+                    "text_color": "#B0C0CD",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65,
+                      "sizes": []
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "38be7a9",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "padding": {
+                  "unit": "px",
+                  "top": "30",
+                  "right": "30",
+                  "bottom": "30",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "row": "20",
+                  "column": "20"
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 54,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "22",
+                  "bottom": "22",
+                  "left": "22",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "7c4312b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Submit Your Inquiry",
+                    "header_size": "h2",
+                    "title_color": "#10243A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Arial",
+                    "typography_font_weight": "600",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 28,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.13,
+                      "sizes": []
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "77c0be2",
+                  "elType": "widget",
+                  "widgetType": "solaceform",
+                  "settings": {
+                    "fields": [
+                      {
+                        "_id": "f66c2fe",
+                        "field_type": "Text",
+                        "field_name": "name",
+                        "field_label": "Name",
+                        "field_placeholder": "Name",
+                        "field_required": "yes",
+                        "column_width": "100",
+                        "rows": 3
+                      },
+                      {
+                        "_id": "2ba00cb",
+                        "field_type": "Text",
+                        "field_name": "company",
+                        "field_label": "Company",
+                        "field_placeholder": "Company",
+                        "field_required": "",
+                        "column_width": "100",
+                        "rows": 3
+                      },
+                      {
+                        "_id": "655513f",
+                        "field_type": "Email",
+                        "field_name": "email",
+                        "field_label": "Email",
+                        "field_placeholder": "Email",
+                        "field_required": "yes",
+                        "column_width": "100",
+                        "rows": 3
+                      },
+                      {
+                        "_id": "2a20262",
+                        "field_type": "Text",
+                        "field_name": "whatsapp",
+                        "field_label": "WhatsApp",
+                        "field_placeholder": "WhatsApp",
+                        "field_required": "",
+                        "column_width": "100",
+                        "rows": 3
+                      },
+                      {
+                        "_id": "5b64500",
+                        "field_type": "Textarea",
+                        "field_name": "requirement",
+                        "field_label": "Requirement",
+                        "field_placeholder": "Requirement",
+                        "field_required": "yes",
+                        "column_width": "100",
+                        "rows": 3
+                      }
+                    ],
+                    "show_label": "yes",
+                    "email_to": "lily900720@126.com",
+                    "email_subject": "Meida school furniture project inquiry",
+                    "button_text": "Submit Inquiry",
+                    "button_icon": {
+                      "value": "",
+                      "library": ""
+                    },
+                    "button_position": "flex-start",
+                    "button_column_width": "100",
+                    "button_text_color": "#10243A",
+                    "background_background": "classic",
+                    "background_color": "#FF6B2C",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "24",
+                      "bottom": "16",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "success_message": "Your inquiry has been accepted for sending. You can also contact us by email or WhatsApp.",
+                    "error_message": "Your inquiry could not be sent. Please email lily900720@126.com or contact us on WhatsApp."
+                  },
+                  "elements": []
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "b16fc3e",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "64",
+          "bottom": "76",
+          "left": "64",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 20,
+          "row": "20",
+          "column": "20"
+        },
+        "_element_id": "footer",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "42",
+          "right": "22",
+          "bottom": "42",
+          "left": "22",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#10243A"
+      },
+      "elements": [
+        {
+          "id": "400c9d5",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "MEIDA GROUP",
+            "header_size": "p",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 26,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.13,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "0c0e82b",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Manufacturer of educational furniture, desks, chairs and dormitory beds.</p>",
+            "text_color": "#D8E3EC",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "4e41277",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p><a href=\"https://meida-furniture.com/?page_id=99&preview=true\">Home</a> · <a href=\"https://meida-furniture.com/?page_id=124&preview=true\">Products</a> · <a href=\"https://meida-furniture.com/?page_id=99&preview=true#why-meida\">About Us</a> · <a href=\"https://meida-furniture.com/?page_id=129&preview=true\">Factory</a> · <a href=\"https://meida-furniture.com/?page_id=131&preview=true\">Cases</a> · <a href=\"https://meida-furniture.com/?page_id=130&preview=true\">Certificates</a> · <a href=\"https://meida-furniture.com/?page_id=99&preview=true#quote\">Contact Us</a></p>",
+            "text_color": "#D8E3EC",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "4142083",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p><a href=\"mailto:lily900720@126.com\">lily900720@126.com</a> · <a href=\"https://wa.me/8618779980720\">WhatsApp +86 18779980720</a></p>",
+            "text_color": "#D8E3EC",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 14,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "1b23df8",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>© 2026 Meida Group. All rights reserved.</p>",
+            "text_color": "#9DB1C2",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "90a11b3",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "36",
+          "right": "36",
+          "bottom": "36",
+          "left": "36",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 20,
+          "row": "20",
+          "column": "20"
+        },
+        "_element_id": "inquiry-modal-content",
+        "padding_mobile": {
+          "unit": "px",
+          "top": "26",
+          "right": "26",
+          "bottom": "26",
+          "left": "26",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "fa42ed5",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Send Inquiry",
+            "header_size": "h2",
+            "title_color": "#10243A",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 30,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 30,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.13,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "_element_id": "inquiry-popup-heading"
+          },
+          "elements": []
+        },
+        {
+          "id": "da6b040",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Tell us about your school furniture project.</p>",
+            "text_color": "#526477",
+            "typography_typography": "custom",
+            "typography_font_family": "Arial",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "b4c5286",
+          "elType": "widget",
+          "widgetType": "solaceform",
+          "settings": {
+            "fields": [
+              {
+                "_id": "21761f4",
+                "field_type": "Text",
+                "field_name": "name",
+                "field_label": "Name",
+                "field_placeholder": "Name",
+                "field_required": "yes",
+                "column_width": "100",
+                "rows": 3
+              },
+              {
+                "_id": "97481da",
+                "field_type": "Text",
+                "field_name": "company",
+                "field_label": "Company",
+                "field_placeholder": "Company",
+                "field_required": "",
+                "column_width": "100",
+                "rows": 3
+              },
+              {
+                "_id": "ee7d9ee",
+                "field_type": "Email",
+                "field_name": "email",
+                "field_label": "Email",
+                "field_placeholder": "Email",
+                "field_required": "yes",
+                "column_width": "100",
+                "rows": 3
+              },
+              {
+                "_id": "f2b0658",
+                "field_type": "Text",
+                "field_name": "whatsapp",
+                "field_label": "WhatsApp",
+                "field_placeholder": "WhatsApp",
+                "field_required": "",
+                "column_width": "100",
+                "rows": 3
+              },
+              {
+                "_id": "85da099",
+                "field_type": "Textarea",
+                "field_name": "requirement",
+                "field_label": "Requirement",
+                "field_placeholder": "Requirement",
+                "field_required": "yes",
+                "column_width": "100",
+                "rows": 3
+              }
+            ],
+            "show_label": "yes",
+            "email_to": "lily900720@126.com",
+            "email_subject": "Meida school furniture project inquiry",
+            "button_text": "Submit Inquiry",
+            "button_icon": {
+              "value": "",
+              "library": ""
+            },
+            "button_position": "flex-start",
+            "button_column_width": "100",
+            "button_text_color": "#10243A",
+            "background_background": "classic",
+            "background_color": "#FF6B2C",
+            "border_radius": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "text_padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "24",
+              "bottom": "16",
+              "left": "24",
+              "isLinked": false
+            },
+            "success_message": "Your inquiry has been accepted for sending. You can also contact us by email or WhatsApp.",
+            "error_message": "Your inquiry could not be sent. Please email lily900720@126.com or contact us on WhatsApp."
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "973cc4c",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "row": "0",
+          "column": "0"
+        }
+      },
+      "elements": [
+        {
+          "id": "5084ff2",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<style>\n#factory-track,#case-track{display:flex;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}\n#factory-track>div{flex:0 0 100%;scroll-snap-align:start;min-width:0}\n#case-track>div{flex:0 0 31%;scroll-snap-align:start;min-width:0}\n.brochure-crop{position:relative;overflow:hidden;aspect-ratio:1.3;height:auto!important;background:#fff}\n.brochure-crop>.elementor-widget-container,.brochure-crop a{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidden}\n.brochure-crop img{position:absolute;max-width:none!important;height:auto!important;object-fit:initial!important}\n.crop-desk img{width:229%!important;left:-120%;top:-22%}\n.crop-highschool img{width:237%!important;left:-128%;top:-25%}\n.crop-university img{width:214%!important;left:-3%;top:-3%}\n.crop-classroom img{width:773%!important;left:-516%;top:-39%}\n.crop-dormitory img{width:773%!important;left:-393%;top:-39%}\n.crop-library{aspect-ratio:1.073}\n.crop-office{aspect-ratio:1.2}\n.crop-library img{width:773%!important;left:-393%;top:-171%}\n.crop-office img{width:773%!important;left:-639%;top:-45%}\n#inquiry-modal-content{display:none}\nbody.elementor-editor-active #inquiry-modal-content{display:flex}\n#meida-inquiry-dialog{border:0;padding:0;width:min(610px,calc(100vw - 28px));max-height:calc(100dvh - 36px);overflow:auto;background:#fff;color:#10243A;box-shadow:0 20px 90px #0006}\n#meida-inquiry-dialog::backdrop{background:#10243abf}\n#meida-inquiry-dialog #inquiry-modal-content{display:flex}\n#meida-inquiry-close{position:absolute;z-index:3;top:8px;right:8px;background:#fff;color:#10243A;border:0;width:40px;height:40px;font-size:28px;cursor:pointer}\n#quote input,#quote textarea,#inquiry-modal-content input,#inquiry-modal-content textarea{max-width:100%;width:100%;box-sizing:border-box;padding:12px;border:1px solid #BCC6CF;border-radius:0;background:#fff;color:#10243A;font:15px/1.5 Arial,sans-serif}\n#quote label,#inquiry-modal-content label{display:block;color:#10243A;font:14px/1.5 Arial,sans-serif;margin:8px 0}\n#quote button[type=\"submit\"],#inquiry-modal-content button[type=\"submit\"]{background:#FF6B2C;color:#10243A;border:0;border-radius:0;padding:15px 24px}\n#footer a{color:#DCE7EE}\na:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #FF6B2C;outline-offset:3px}\n@media(max-width:767px){#case-track>div{flex-basis:85%}}\n@media(prefers-reduced-motion:reduce){#factory-track,#case-track{scroll-behavior:auto}}\n</style>\n<dialog id=\"meida-inquiry-dialog\" aria-labelledby=\"inquiry-popup-heading\"><button id=\"meida-inquiry-close\" type=\"button\" aria-label=\"Close inquiry form\">×</button></dialog>\n<script>\n(()=>{function start(){\n const dialog=document.getElementById('meida-inquiry-dialog'),content=document.getElementById('inquiry-modal-content');let opener=null;\n if(dialog&&content&&typeof dialog.showModal==='function'){\n dialog.appendChild(content);document.querySelectorAll('a[href=\"#inquiry-modal-content\"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();opener=a;dialog.showModal();dialog.querySelector('input:not([type=\"hidden\"])')?.focus();}));\n document.getElementById('meida-inquiry-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>opener?.focus());\n dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});\n }else document.querySelectorAll('a[href=\"#inquiry-modal-content\"]').forEach(a=>a.href='#quote');\n for(const name of ['factory','case'])for(const dir of ['prev','next']){const btn=document.querySelector('#'+name+'-'+dir+' a'),track=document.getElementById(name+'-track');if(!btn||!track)continue;btn.setAttribute('role','button');btn.setAttribute('aria-label',(dir==='next'?'Next ':'Previous ')+name+' image');btn.addEventListener('click',e=>{e.preventDefault();const child=track.firstElementChild;const distance=child.getBoundingClientRect().width+parseFloat(getComputedStyle(track).columnGap||0);const end=track.scrollWidth-track.clientWidth;const next=dir==='next'?(track.scrollLeft>=end-5?0:track.scrollLeft+distance):(track.scrollLeft<=5?end:track.scrollLeft-distance);track.scrollTo({left:next,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});btn.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();btn.click();}});}\n }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();})();\n</script>\n"
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0ed891c",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "row": "0",
+          "column": "0"
+        }
+      },
+      "elements": [
+        {
+          "id": "a4ded14",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<!-- Managed QR media: enhancement-assets.json; replace_contact_qr.py updates both languages. -->\n<aside id=\"meida-contact-rail\" aria-label=\"Contact our team\">\n <div id=\"meida-contact-email-item\">\n  <a id=\"meida-contact-email\" href=\"mailto:lily900720@126.com\" aria-label=\"Email lily900720@126.com\" aria-describedby=\"meida-email-panel\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"1\"/><path d=\"m3 6 9 7 9-7\"/></svg><span>Email</span></a>\n  <div id=\"meida-email-panel\" role=\"tooltip\"><strong>Email</strong><span>lily900720@126.com</span></div>\n </div>\n <div id=\"meida-contact-phone-item\">\n  <a id=\"meida-contact-phone\" href=\"tel:+8618779980720\" aria-label=\"Phone +86 18779980720\" aria-describedby=\"meida-phone-panel\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 3H4c-2 7 6 17 13 18l3-3-5-4-2 2c-3-1-5-4-5-6l2-2z\"/></svg><span>Phone</span></a>\n  <div id=\"meida-phone-panel\" role=\"tooltip\"><strong>Phone</strong><span>+86 18779980720</span></div>\n </div>\n <div id=\"meida-contact-whatsapp-item\">\n  <a id=\"meida-contact-whatsapp\" href=\"https://wa.me/8618779980720\" target=\"_blank\" rel=\"noopener\" aria-label=\"WhatsApp +86 18779980720\" aria-describedby=\"meida-whatsapp-panel\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 17 2 22l6-2A9 9 0 1 0 4 17Z\"/><path d=\"M9 7 7 9c0 4 4 8 7 8l2-2-3-2-1 1-2-3 1-1z\"/></svg><span>WhatsApp</span></a>\n  <div id=\"meida-whatsapp-panel\" role=\"tooltip\"><strong>WhatsApp</strong><img id=\"meida-whatsapp-qr\" alt=\"WhatsApp QR\" width=\"220\" height=\"220\" hidden><div id=\"meida-whatsapp-pending\">＋<span>QR code coming soon</span></div><small>+86 18779980720</small></div>\n </div>\n</aside>\n<style>\n#meida-contact-rail{position:fixed;z-index:999;right:12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;width:64px;background:#10243A;border:1px solid #ffffff44;box-shadow:0 4px 20px #10243a24}\n#meida-contact-rail>div{position:relative}\n#meida-contact-rail>div>a{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:64px;width:100%;padding:9px 2px;border-bottom:1px solid #ffffff30;border-radius:0;color:#fff;text-decoration:none;font:10px/1.2 Arial,sans-serif;cursor:pointer}\n#meida-contact-rail>div:last-child>a{border-bottom:0}\n#meida-contact-rail>div:hover>a,#meida-contact-rail>div:focus-within>a{background:#FF6B2C;color:#10243A}\n#meida-contact-rail svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}\n#meida-contact-rail :focus-visible{outline:3px solid #FF6B2C;outline-offset:3px}\n#meida-contact-rail [role=\"tooltip\"]{box-sizing:border-box;position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%) translateX(6px);width:280px;padding:22px 24px;background:white;color:#10243A;box-shadow:0 10px 40px #10243a30;border-top:3px solid #FF6B2C;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;font:15px/1.6 Arial,sans-serif;text-align:left}\n#meida-contact-rail [role=\"tooltip\"]::after{content:\"\";position:absolute;left:100%;top:0;width:14px;height:100%;background:transparent}\n#meida-contact-rail [role=\"tooltip\"] strong,#meida-contact-rail [role=\"tooltip\"] span{display:block}\n#meida-contact-rail [role=\"tooltip\"] strong{font-size:12px;letter-spacing:1px;margin-bottom:8px;color:#6B7C8B}\n#meida-contact-rail [role=\"tooltip\"]>span{white-space:nowrap}\n#meida-contact-rail [role=\"tooltip\"] small{display:block;font-size:12px;margin-top:12px;line-height:1.5}\n#meida-contact-rail>div:hover>[role=\"tooltip\"],#meida-contact-rail>div:focus-within>[role=\"tooltip\"]{visibility:visible;opacity:1;transform:translateY(-50%) translateX(0);pointer-events:auto;transition-delay:.14s}\n#meida-contact-rail>div[data-dismissed=\"true\"]>[role=\"tooltip\"]{visibility:hidden;opacity:0;pointer-events:none}\n#meida-contact-rail img{width:220px;height:220px;object-fit:contain;margin:auto;padding:8px;background:#fff;box-sizing:content-box;max-width:100%}\n#meida-contact-rail [id$=\"-pending\"]{display:flex;flex-direction:column;justify-content:center;align-items:center;aspect-ratio:1;background:#F2F5F6;border:1px dashed #A7B4BE;color:#748897;font-size:38px}\n#meida-contact-rail [id$=\"-pending\"] span{font-size:13px;letter-spacing:0}\n#meida-contact-rail [hidden]{display:none!important}\n@media(max-width:767px){#meida-contact-rail{top:auto;bottom:max(12px,env(safe-area-inset-bottom));right:12px;transform:none;width:auto;flex-direction:row}#meida-contact-rail>div{position:static}#meida-contact-rail>div>a{width:52px;min-height:52px;border-bottom:0;border-right:1px solid #ffffff30;padding:6px 2px;font-size:9px}#meida-contact-rail svg{width:21px;height:21px}#meida-contact-rail [role=\"tooltip\"]{right:0;top:auto;bottom:calc(100% + 12px);width:min(280px,calc(100vw - 24px));transform:translateY(6px)}#meida-contact-rail>div:hover>[role=\"tooltip\"],#meida-contact-rail>div:focus-within>[role=\"tooltip\"]{transform:translateY(0)}#meida-contact-rail [role=\"tooltip\"]::after{left:0;top:100%;height:14px;width:100%}#footer{padding-bottom:105px}}\n@media(prefers-reduced-motion:reduce){#meida-contact-rail [role=\"tooltip\"]{transition:none}}\n</style>\n<script>\n(()=>{const assets={\"wechat_qr\": {\"id\": 45, \"url\": \"https://meida-furniture.com/wp-content/uploads/2026/10/meida-wechat-qr-placeholder.png\", \"pending\": true}, \"whatsapp_qr\": {\"id\": 94, \"url\": \"https://meida-furniture.com/wp-content/uploads/2026/10/meida-whatsapp-qr.png\", \"pending\": false}},language='en';function init(){\n document.documentElement.lang=language==='zh'?'zh-CN':'en';\n\n const item=assets.whatsapp_qr,img=document.getElementById('meida-whatsapp-qr'),pending=document.getElementById('meida-whatsapp-pending');img.src=item.url;img.hidden=item.pending;pending.hidden=!item.pending;\n img.addEventListener('error',()=>{img.hidden=true;pending.hidden=false;pending.querySelector('span').textContent=language==='zh'?'二维码暂时无法加载，请点击图标联系。':'QR unavailable. Click the icon to chat.';});\n document.querySelectorAll('#meida-contact-rail>div').forEach(item=>{item.addEventListener('mouseenter',()=>delete item.dataset.dismissed);item.addEventListener('mouseleave',()=>delete item.dataset.dismissed);item.addEventListener('focusin',()=>delete item.dataset.dismissed);});\n document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('#meida-contact-rail>div').forEach(item=>item.dataset.dismissed='true');});\n }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();\n</script>\n"
+          },
+          "elements": []
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "phase": "english_first",
+  "site_host": "meida-furniture.com",
+  "indexable_page_ids": [99, 124, 131, 814, 815],
+  "indexable_post_types": ["meida_product", "meida_case"],
+  "blocked_taxonomies": ["mc_product_category", "mc_project_space"],
+  "locale_prefixes": {
+    "zh": "zh-Hans",
+    "zh-hant": "zh-Hant",
+    "es": "es",
+    "ar": "ar",
+    "ru": "ru",
+    "vi": "vi",
+    "id": "id",
+    "fr": "fr",
+    "de": "de",
+    "pt": "pt",
+    "ja": "ja",
+    "ko": "ko",
+    "th": "th",
+    "tr": "tr"
+  },
+  "core_profiles": {
+    "99": {
+      "key": "home",
+      "title": "School & Apartment Furniture Manufacturer | Meida",
+      "description": "Meida manufactures custom school, dormitory and apartment furniture, supporting overseas projects from product development through delivery."
+    },
+    "124": {
+      "key": "products",
+      "title": "School & Apartment Furniture Products | Meida",
+      "description": "Explore Meida school, dormitory and apartment furniture, including desks, chairs, beds, storage and custom project furniture."
+    },
+    "131": {
+      "key": "projects",
+      "title": "School & Apartment Furniture Projects | Meida",
+      "description": "View Meida furniture projects for schools, dormitories, apartments and related educational or residential spaces."
+    },
+    "814": {
+      "key": "about",
+      "title": "About Meida | Educational Furniture Manufacturer",
+      "description": "Learn about Meida's educational furniture manufacturing, production processes, project delivery capabilities, qualifications and company history."
+    },
+    "815": {
+      "key": "contact",
+      "title": "Contact Meida | Custom Furniture Project Inquiry",
+      "description": "Contact Meida about custom school, dormitory or apartment furniture, project specifications, quantities, delivery requirements and quotations."
+    }
+  }
+}

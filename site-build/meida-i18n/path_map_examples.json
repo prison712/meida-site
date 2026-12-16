@@ -1,0 +1,87 @@
+[
+  {
+    "locale": "en",
+    "from": "/products/",
+    "to": "/products/"
+  },
+  {
+    "locale": "zh-Hans",
+    "from": "/products/",
+    "to": "/zh/products/"
+  },
+  {
+    "locale": "zh-Hans",
+    "from": "/",
+    "to": "/zh/"
+  },
+  {
+    "locale": "zh-Hans",
+    "from": "/zh/products/",
+    "to": "/zh/products/"
+  },
+  {
+    "locale": "en",
+    "from": "/zh/",
+    "to": "/"
+  },
+  {
+    "locale": "en",
+    "from": "/zh/products/",
+    "to": "/products/"
+  },
+  {
+    "locale": "zh-Hans",
+    "from": "/zh-hant/products/",
+    "to": "/zh/products/"
+  },
+  {
+    "locale": "en",
+    "from": "/zh-hant/about/",
+    "to": "/about/"
+  },
+  {
+    "locale": "zh-Hant",
+    "from": "/products/",
+    "to": "/zh-hant/products/"
+  },
+  {
+    "locale": "es",
+    "from": "/contact-us/",
+    "to": "/es/contact-us/"
+  },
+  {
+    "locale": "es",
+    "from": "/zh/contact-us/",
+    "to": "/es/contact-us/"
+  },
+  {
+    "locale": "es",
+    "from": "/archive/",
+    "to": "/es/"
+  },
+  {
+    "locale": "ar",
+    "from": "/",
+    "to": "/ar/"
+  },
+  {
+    "locale": "ar",
+    "from": "/products/",
+    "to": "/ar/products/"
+  },
+  {
+    "locale": "fr",
+    "from": "/",
+    "to": "/fr/"
+  },
+  {
+    "locale": "en",
+    "from": "/identity/",
+    "to": "/identity/"
+  },
+  {
+    "locale": "zh-Hans",
+    "from": "/thailand/",
+    "to": "/zh/thailand/"
+  }
+]

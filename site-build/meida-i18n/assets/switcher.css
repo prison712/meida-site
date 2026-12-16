@@ -1,0 +1,58 @@
+#meida-lang-switcher {
+  position: relative;
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+#meida-lang-switcher .meida-lang__btn {
+  margin: 0;
+  padding: 6px 8px;
+  border: 0;
+  background: transparent;
+  color: #4B4D52;
+  font: inherit;
+  cursor: pointer;
+}
+
+#meida-lang-switcher .meida-lang__menu {
+  display: none;
+  position: absolute;
+  z-index: 30;
+  top: 100%;
+  right: 0;
+  min-width: 180px;
+  margin: 4px 0 0;
+  padding: 6px 0;
+  list-style: none;
+  background: #4B4D52;
+  color: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+#meida-lang-switcher[data-open="true"] .meida-lang__menu {
+  display: block;
+}
+
+#meida-lang-switcher .meida-lang__menu a {
+  display: block;
+  padding: 8px 16px;
+  color: #FFFFFF;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+#meida-lang-switcher .meida-lang__menu a:hover,
+#meida-lang-switcher .meida-lang__menu a:focus {
+  background: #6E7178;
+  color: #FFFFFF;
+}
+
+#meida-lang-switcher .meida-lang__menu a[aria-current="page"] {
+  background: #5A5D63;
+}
+
+#meida-lang-switcher .meida-lang__menu a[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}

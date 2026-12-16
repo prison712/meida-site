@@ -1,0 +1,42 @@
+/* Arabic mini-home only. direction:rtl already starts flex rows on the right. */
+[dir="rtl"] body {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .meida-home__bar {
+  flex-direction: row;
+}
+
+[dir="rtl"] .meida-home__title,
+[dir="rtl"] .meida-home__lead,
+[dir="rtl"] .meida-home__eyebrow {
+  text-align: right;
+}
+
+[dir="rtl"] .meida-home__eyebrow::after {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+[dir="rtl"] .meida-home__actions {
+  margin-right: 0;
+  margin-left: 0;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+[dir="rtl"] #meida-lang-switcher .meida-lang__menu {
+  right: auto;
+  left: 0;
+  margin-right: 0;
+  margin-left: 0;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+[dir="rtl"] #meida-lang-switcher .meida-lang__menu a {
+  text-align: right;
+  padding-right: 16px;
+  padding-left: 16px;
+}

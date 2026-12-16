@@ -1,0 +1,414 @@
+[
+  {
+    "id": "c316c52",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "padding": {
+        "unit": "px",
+        "top": "14",
+        "right": "48",
+        "bottom": "14",
+        "left": "48",
+        "isLinked": false
+      },
+      "flex_gap": {
+        "unit": "px",
+        "size": 20,
+        "row": "20",
+        "column": "20"
+      },
+      "flex_direction_mobile": "column",
+      "padding_mobile": {
+        "unit": "px",
+        "top": "12",
+        "right": "20",
+        "bottom": "12",
+        "left": "20",
+        "isLinked": false
+      },
+      "flex_align_items": "center",
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "_element_id": "meida-site-header"
+    },
+    "elements": [
+      {
+        "id": "994574d",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "row": "12",
+            "column": "12"
+          },
+          "flex_direction_mobile": "row",
+          "width": {
+            "unit": "%",
+            "size": 27,
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "flex_align_items": "center",
+          "_element_id": "meida-header-brand-wrap"
+        },
+        "elements": [
+          {
+            "id": "3a6f3de",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+              "image": {
+                "id": 41,
+                "url": "https://meida-furniture.com/wp-content/uploads/2026/10/meida-brand-logo-1024x1024.jpg"
+              },
+              "image_size": "full",
+              "width": {
+                "unit": "px",
+                "size": 52,
+                "sizes": []
+              },
+              "height": {
+                "unit": "px",
+                "size": 52,
+                "sizes": []
+              },
+              "height_mobile": {
+                "unit": "px",
+                "size": 44,
+                "sizes": []
+              },
+              "object-fit": "contain",
+              "link_to": "custom",
+              "link": {
+                "url": "https://meida-furniture.com/"
+              },
+              "_element_id": "meida-header-logo",
+              "width_mobile": {
+                "unit": "px",
+                "size": 44,
+                "sizes": []
+              },
+              "image_border_radius": {
+                "unit": "%",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "cfdca23",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "MEIDA GROUP",
+              "header_size": "p",
+              "title_color": "#10243A",
+              "typography_typography": "custom",
+              "typography_font_family": "Arial",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 22,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.13,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_element_id": "meida-header-brand"
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "e03db8a",
+        "elType": "widget",
+        "widgetType": "html",
+        "settings": {
+          "html": "<button id=\"meida-menu-toggle\" type=\"button\" aria-controls=\"meida-primary-menu\" aria-expanded=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke-width=\"1.7\" aria-hidden=\"true\"><path d=\"M3 6h18M3 12h18M3 18h18\"/></svg><span>Menu</span></button>",
+          "_element_id": "meida-menu-control",
+          "_margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "caf1a02",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_gap": {
+            "unit": "px",
+            "size": 4,
+            "row": "4",
+            "column": "4"
+          },
+          "flex_direction_mobile": "column",
+          "width": {
+            "unit": "%",
+            "size": 73,
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "flex_justify_content": "flex-end",
+          "flex_wrap": "nowrap",
+          "_element_id": "meida-primary-menu"
+        },
+        "elements": [
+          {
+            "id": "2cd98f8",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Home",
+              "link": {
+                "url": "https://meida-furniture.com/"
+              },
+              "button_text_color": "#10243A",
+              "background_color": "#FFFFFF00",
+              "border_radius": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "13",
+                "right": "14",
+                "bottom": "13",
+                "left": "14",
+                "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Arial",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 13,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_id": "meida-header-link-home"
+            },
+            "elements": []
+          },
+          {
+            "id": "5aab78d",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Products",
+              "link": {
+                "url": "https://meida-furniture.com/products/"
+              },
+              "button_text_color": "#10243A",
+              "background_color": "#FFFFFF00",
+              "border_radius": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "13",
+                "right": "14",
+                "bottom": "13",
+                "left": "14",
+                "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Arial",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 13,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_id": "meida-header-link-products"
+            },
+            "elements": []
+          },
+          {
+            "id": "f106fbb",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Projects",
+              "link": {
+                "url": "https://meida-furniture.com/projects/"
+              },
+              "button_text_color": "#10243A",
+              "background_color": "#FFFFFF00",
+              "border_radius": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "13",
+                "right": "14",
+                "bottom": "13",
+                "left": "14",
+                "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Arial",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 13,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_id": "meida-header-link-projects"
+            },
+            "elements": []
+          },
+          {
+            "id": "7e126f0",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "About Meida",
+              "link": {
+                "url": "https://meida-furniture.com/#company-intro"
+              },
+              "button_text_color": "#10243A",
+              "background_color": "#FFFFFF00",
+              "border_radius": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "13",
+                "right": "14",
+                "bottom": "13",
+                "left": "14",
+                "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Arial",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 13,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "_element_id": "meida-header-link-about"
+            },
+            "elements": []
+          },
+          {
+            "id": "11045c3",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Send Inquiry",
+              "link": {
+                "url": "#inquiry-modal-content"
+              },
+              "button_text_color": "#10243A",
+              "background_color": "#FF6B2C",
+              "border_radius": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "15",
+                "right": "20",
+                "bottom": "15",
+                "left": "20",
+                "isLinked": false
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Arial",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 13,
+                "sizes": []
+              },
+              "typography_font_weight": "600"
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

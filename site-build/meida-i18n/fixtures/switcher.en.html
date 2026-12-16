@@ -1,0 +1,54 @@
+<div id="meida-lang-switcher" class="meida-lang" data-current="en"><button type="button" class="meida-lang__btn" aria-expanded="false" aria-haspopup="menu" aria-controls="meida-lang-menu" data-lazy-src="assets/switcher.js">EN</button><ul id="meida-lang-menu" class="meida-lang__menu" role="menu">
+<li role="none"><a role="menuitem" href="/zh/" hreflang="zh-Hans" data-locale="zh-Hans">简 · 简体中文</a></li>
+<li role="none"><a role="menuitem" href="/zh-hant/" hreflang="zh-Hant" data-locale="zh-Hant">繁 · 繁體中文</a></li>
+<li role="none"><a role="menuitem" href="/" hreflang="en" data-locale="en" aria-current="page">EN · English</a></li>
+<li role="none"><a role="menuitem" href="/es/" hreflang="es" data-locale="es">ES · Español</a></li>
+<li role="none"><a role="menuitem" href="/fr/" hreflang="fr" data-locale="fr">FR · Français</a></li>
+<li role="none"><a role="menuitem" href="/de/" hreflang="de" data-locale="de">DE · Deutsch</a></li>
+<li role="none"><a role="menuitem" href="/ru/" hreflang="ru" data-locale="ru">RU · Русский</a></li>
+<li role="none"><a role="menuitem" href="/pt/" hreflang="pt" data-locale="pt">PT · Português</a></li>
+<li role="none"><a role="menuitem" href="/ja/" hreflang="ja" data-locale="ja">日 · 日本語</a></li>
+<li role="none"><a role="menuitem" href="/ko/" hreflang="ko" data-locale="ko">한 · 한국어</a></li>
+<li role="none"><a role="menuitem" href="/vi/" hreflang="vi" data-locale="vi">VI · Tiếng Việt</a></li>
+<li role="none"><a role="menuitem" href="/th/" hreflang="th" data-locale="th">TH · ไทย</a></li>
+<li role="none"><a role="menuitem" href="/ar/" hreflang="ar" data-locale="ar" dir="rtl">AR · العربية</a></li>
+<li role="none"><a role="menuitem" href="/id/" hreflang="id" data-locale="id">ID · Indonesia</a></li>
+<li role="none"><a role="menuitem" href="/tr/" hreflang="tr" data-locale="tr">TR · Türkçe</a></li>
+</ul></div>
+<script>
+(function(){
+var root=document.getElementById("meida-lang-switcher");
+if(!root)return;
+var btn=root.querySelector("[data-lazy-src]");
+if(!btn)return;
+var started=false;
+function setOpen(open){
+if(open){root.setAttribute("data-open","true");btn.setAttribute("aria-expanded","true");}
+else{root.removeAttribute("data-open");btn.setAttribute("aria-expanded","false");}
+}
+function onBtn(e){
+e.stopPropagation();
+if(root.getAttribute("data-bound")==="1")return;
+if(!started){
+started=true;
+setOpen(true);
+var s=document.createElement("script");
+s.src=btn.getAttribute("data-lazy-src");
+document.head.appendChild(s);
+return;
+}
+setOpen(root.getAttribute("data-open")!=="true");
+}
+function onKey(e){
+if(root.getAttribute("data-bound")==="1")return;
+if(e.key==="Escape"||e.key==="Esc")setOpen(false);
+}
+function onDoc(e){
+if(root.getAttribute("data-bound")==="1")return;
+if(!root.contains(e.target))setOpen(false);
+}
+btn.addEventListener("click",onBtn);
+document.addEventListener("keydown",onKey);
+document.addEventListener("click",onDoc);
+})();
+</script>
